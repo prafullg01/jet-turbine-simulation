@@ -35,6 +35,7 @@ ExportedObj/
 *.csproj
 *.unityproj
 *.sln
+*.slnx
 *.suo
 *.tmp
 *.user
@@ -46,6 +47,10 @@ ExportedObj/
 *.mdb
 *.opendb
 *.VC.db
+
+# Unity crash recovery
+/[Aa]ssets/_Recovery/
+/[Aa]ssets/_Recovery.meta
 
 # Unity3D generated meta files
 *.pidb.meta
